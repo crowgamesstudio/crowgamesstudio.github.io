@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://crowgamesstudio.github.io/sitemap.xml
